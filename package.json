@@ -1,22 +1,22 @@
 {
   "name": "django-banking-app",
   "version": "1.0.0",
-  "description": "An MVP banking app built with Python, Django, & Bootstrap demonstrating core banking functionalities.",
+  "description": "A Django-based banking management system with user authentication, accounts, transactions, KYC and Stripe test integration..",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kalvincalimag/django-banking-app.git"
+    "url": "https://github.com/Seif-bh2000/django-banking-system.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/kalvincalimag/django-banking-app/issues"
+    "url": "https://github.com/Seif-bh2000/django-banking-system/issues"
   },
-  "homepage": "https://github.com/kalvincalimag/django-banking-app#readme",
+  
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
     "animate.css": "^4.1.1",

@@ -1,23 +1,35 @@
+
+# Environment variables
 .env
-db.sqlite3
+.env.*
+!.env.example
+
+# Python
 __pycache__/
-*.pyc
-local_documentation.txt
-
-/media/
-/staticfiles/
-
+*.py[cod]
 *.pyo
-*.pyd
 
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Django
+db.sqlite3
+media/
+
+# Node
+node_modules/
+dist/
+
+# IDE
 .vscode/
+.idea/
 
+# OS
 .DS_Store
+Thumbs.db
 
-.env.local
-
-**/venv/
-
+# Debug and log files
+DEBUG.log
 *.log
-
-local_doc.txt
