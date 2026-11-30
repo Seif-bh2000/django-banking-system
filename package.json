@@ -1,0 +1,36 @@
+{
+  "name": "django-banking-app",
+  "version": "1.0.0",
+  "description": "An MVP banking app built with Python, Django, & Bootstrap demonstrating core banking functionalities.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalvincalimag/django-banking-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kalvincalimag/django-banking-app/issues"
+  },
+  "homepage": "https://github.com/kalvincalimag/django-banking-app#readme",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "animate.css": "^4.1.1",
+    "bootstrap": "^5.0.2",
+    "bootstrap-icons": "^1.13.2",
+    "chart.js": "^4.6.2",
+    "datatables.net-bs5": "^3.1.6",
+    "datatables.net-responsive-bs5": "^4.1.1",
+    "flatpickr": "^4.6.13",
+    "jquery": "^4.1.0",
+    "select2": "^4.2.0",
+    "sweetalert2": "^11.26.26"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
